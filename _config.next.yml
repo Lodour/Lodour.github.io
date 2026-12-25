@@ -76,9 +76,10 @@ avatar:
 site_state: false
 
 social:
+  Home: https://rollroll.me || fas fa-house
   GitHub: https://github.com/Lodour || fab fa-github
   Instagram: https://instagram.com/gy.roll || fab fa-instagram
-  Academic: https://pages.cs.wisc.edu/~gy || fas fa-graduation-cap
+  Research: https://research.rollroll.me || fas fa-graduation-cap
   RSS: /atom.xml || fas fa-rss
 
 social_icons:

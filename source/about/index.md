@@ -13,4 +13,4 @@ toc:
 
 不定期更新生活随感和技术笔记。
 
-欢迎访问我的 [学术主页](https://pages.cs.wisc.edu/~gy/) 获取更多信息。
+欢迎访问我的 [学术主页](https://research.rollroll.me) 或 [个人主页](https://rollroll.me) 获取更多信息。
