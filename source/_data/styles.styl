@@ -1155,3 +1155,29 @@ img[src$='#600x'] { width:600px; }
 img[src$='#650x'] { width:650px; }
 
 img.fancybox-image { width:100%; }
+
+
+/**********************************************************/
+/******************** 阅读全文原地过渡 *********************/
+/**********************************************************/
+
+@keyframes read-more-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .post-body.read-more-reveal #more ~ * {
+    animation: read-more-fade-in .32s ease-out both;
+  }
+}
+
+.read-more-focus:focus:not(:focus-visible) {
+  outline: none;
+}
