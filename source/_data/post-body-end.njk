@@ -23,7 +23,7 @@
         </div>
       </div>
     {%- endif %}
-    {%- if post.updated %}
+    {%- if post.updated and date(post.updated) != date(post.date) %}
       <div class="license-meta-item">
         <div class="license-meta-title">更新于</div>
         <div class="license-meta-text">
@@ -49,7 +49,7 @@
         {%- if post.orig_author %}
           原作许可协议
         {%- elif post.cc_license %}
-          <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank">CC BY-NC-SA 4.0</a>
+          <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" rel="noopener noreferrer" target="_blank">CC BY-NC-SA 4.0</a>
         {% else %}
           禁止转载引用
         {%- endif %}

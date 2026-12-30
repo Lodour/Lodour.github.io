@@ -1,7 +1,7 @@
-// 页面宽度和圆角度数
-$content-desktop              = 90%;
-$content-desktop-large        = 72%;
-$content-desktop-largest      = 55%;
+// 页面宽度和圆角度数（单一最大宽度 + 连续缩放，避免断点跳变）
+$content-desktop              = unquote('min(1040px, calc(100% - 40px))');
+$content-desktop-large        = $content-desktop;
+$content-desktop-largest      = $content-desktop;
 $myradius                     = 8px;
 
 // 颜色
@@ -23,7 +23,7 @@ $menu-item-bg-color-dark      = #3e4b5e;
 
 // 代码框
 $highlight-background         = #f4f5f7;
-$highlight-background-dark    = #3c495b;
+$highlight-background-dark    = #1e2530;
 
 // 表格
 $table-row-odd-bg-color       = $blockquote-bg-color;
