@@ -1,5 +1,5 @@
 @font-face {
-    font-family: 'Long Cang';
-    src: url(./longcang-regular.woff2);
-    font-display: swap;
+  font-family: 'Long Cang';
+  src: url(./longcang-regular.woff2) format('woff2');
+  font-display: swap;
 }

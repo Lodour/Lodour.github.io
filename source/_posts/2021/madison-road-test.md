@@ -25,7 +25,7 @@ updated: 2021-11-17 12:28:36
 
 返程在 Stop Sign 这里右拐是到中间的车道，右边是 Bike Path。左拐到大路后是在右侧车道，这里应该会让你转到左侧车道，最后继续转到左转车道。
 
-{% asset_img test-left.jpg Road Test 路线（左侧） %}
+![Road Test 路线（左侧）](/assets/img/madison-road-test-left.webp)
 
 ## 右侧路线
 
@@ -35,5 +35,5 @@ updated: 2021-11-17 12:28:36
 
 原路返回，在路岛右拐的时候注意最右侧是 Bike Path，需要拐到旁边的车道。Subway 左拐后在右侧两车道，前方会从辅路（有 Stop Sign 的地方）右拐回去，这里需要换到右侧车道时需要果断，不然很容易错过路口。
 
-{% asset_img test-right.jpg Road Test 路线（右侧） %}
+![Road Test 路线（右侧）](/assets/img/madison-road-test-right.webp)
 
