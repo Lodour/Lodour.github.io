@@ -29,7 +29,6 @@ category_dir: ''
 code_dir: downloads/code
 i18n_dir: :lang
 skip_render:
-  - 404.html
 
 # Writing
 new_post_name: :year/:title.md # File name of new posts
@@ -44,18 +43,13 @@ render_drafts: false
 post_asset_folder: false
 relative_link: false
 future: true
+syntax_highlighter: highlight.js
 highlight:
-  enable: true
   line_number: false
   auto_detect: false
-  tab_replace: true
+  tab_replace: '  '
   wrap: true
   hljs: false
-prismjs:
-  enable: false
-  preprocess: true
-  line_number: true
-  tab_replace: ''
 
 # Home page setting
 # path: Root path for your blogs index page. (default = '')
@@ -94,6 +88,7 @@ pagination_dir: page
 # Include / Exclude file(s)
 ## include:/exclude: options only apply to the 'source/' folder
 include:
+  - .nojekyll
 exclude:
 ignore:
 
@@ -120,6 +115,20 @@ symbols_count_time:
   total_symbols: false
   total_time: false
   wpm: 300
+
+# hexo-generator-sitemap
+sitemap:
+  path: sitemap.xml
+  rel: false
+  tags: true
+  categories: true
+
+# hexo-generator-searchdb
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: striptags
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment

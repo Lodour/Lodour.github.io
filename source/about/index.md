@@ -1,6 +1,6 @@
 ---
 title: 关于我
-comments: true
+comments: false
 toc:
   enable: false
 ---

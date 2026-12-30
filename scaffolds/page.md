@@ -1,6 +1,6 @@
 ---
 title: {{ title }}
-comments: true
+comments: false
 toc:
   enable: true
 ---

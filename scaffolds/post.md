@@ -2,7 +2,7 @@
 title: {{ title }}
 date: {{ date }}
 updated: {{ date }}
-comments: true
+comments: false
 categories: []
 tags: []
 mathjax: false

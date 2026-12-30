@@ -44,12 +44,11 @@ darkmode: true
 # ---------------------------------------------------------------
 
 favicon:
-  small: /assets/favicon/favicon.ico
+  small: /assets/favicon/favicon-16x16.png
   medium: /assets/favicon/favicon-32x32.png
   apple_touch_icon: /assets/favicon/apple-touch-icon.png
   safari_pinned_tab: /assets/favicon/safari-pinned-tab.svg
   android_manifest: /assets/favicon/site.webmanifest
-  ms_browserconfig: /assets/favicon/browserconfig.xml
 
 
 # ---------------------------------------------------------------
@@ -60,6 +59,7 @@ menu:
   home: / || fa fa-home
   muse: /muse/ || fa fa-lightbulb
   notes: /notes/ || fas fa-book
+  archives: /timeline/ || fa fa-archive
   tags: /tags/ || fa fa-tags
   about: /about/ || fa fa-user
 
@@ -70,7 +70,7 @@ menu:
 # ---------------------------------------------------------------
 
 avatar:
-  url: /assets/img/avatar.jpg
+  url: /assets/img/avatar.webp
   rounded: true
 
 site_state: false
@@ -130,8 +130,8 @@ reward_settings:
   animation: false
 
 reward:
-  wechatpay: /assets/img/wechat.png
-  paypal: /assets/img/paypal.png
+  wechatpay: /assets/img/wechat.webp
+  paypal: /assets/img/paypal.webp
 
 post_navigation: right
 
@@ -141,10 +141,15 @@ post_navigation: right
 # See: https://theme-next.js.org/docs/third-party-services/statistics-and-analytics
 # ---------------------------------------------------------------
 
-baidu_analytics: 82807e8a5d28efd2126da17a0e2830e5
 google_analytics:
   tracking_id: G-B8P0B4PSXJ
   only_pageview: false
+
+umami:
+  enable: true
+  script_url: https://pulse.rollroll.me/p.js
+  website_id: 5fe3cf68-6b26-4947-83d1-1bc963c94f4c
+  host_url: https://pulse.rollroll.me
 
 
 # ---------------------------------------------------------------
@@ -152,7 +157,7 @@ google_analytics:
 # See: https://theme-next.js.org/docs/theme-settings/miscellaneous
 # ---------------------------------------------------------------
 
-preconnect: false
+preconnect: true
 
 theme_color:
   light: "#e7ddc8"
@@ -162,7 +167,7 @@ codeblock:
   # All available themes: https://theme-next.js.org/highlight/
   theme:
     light: github
-    dark: github
+    dark: nord
   copy_button:
     enable: true
     style: flat
@@ -255,29 +260,16 @@ motion:
 
 
 # ---------------------------------------------------------------
-# Comments Settings
-# See: https://theme-next.js.org/docs/third-party-services/comments
+# Search Services
+# See: https://theme-next.js.org/docs/third-party-services/search-services
 # ---------------------------------------------------------------
 
-# See: https://www.npmjs.com/package/@waline/hexo-next
-waline:
+# Local Search
+local_search:
   enable: true
-  serverURL: https://blog-waline.rollroll.me
-  login: disabled
-  meta: [nick, mail, link]
-  requiredMeta: [nick, mail]
-  commentCount: false
-  pageview: false
-  dark: auto
-  emoji:
-    - https://unpkg.com/@waline/emojis@1.0.1/weibo
-    - https://unpkg.com/@waline/emojis@1.0.1/qq
-  lang: zh-CN
-  locale:
-    placeholder: 欢迎评论
-    admin: 站长
-    nick: 昵称*
-    mail: 邮箱*
+  top_n_per_article: 1
+  unescape: false
+  preload: false
 
 # ---------------------------------------------------------------
 # CDN Settings
