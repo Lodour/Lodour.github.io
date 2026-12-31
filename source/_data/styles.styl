@@ -111,7 +111,7 @@ header.header {
 +tablet-mobile() {
   .main,
   .footer-inner {
-    width: unquote('min(700px, 100%)');
+    width: unquote('min(716px, 100%)');
     margin: 0 auto;
   }
 
@@ -178,19 +178,51 @@ header.header {
 /************************ 文章 ****************************/
 /**********************************************************/
 
-/* 文章卡片 */
+/* 内容容器启用 inline-size 容器查询，使卡片内边距与间距随内容区宽度平滑过渡 */
+.main-inner {
+  container-type: inline-size;
+}
+
+/* 文章卡片（内边距随容器宽度连续缩放，消除 991px / 767px 跳变） */
 .post-block {
+  --post-padding-x: unquote('clamp(14px, calc(7.5vw - 13.7px), 40px)');
+  --post-padding-y: unquote('clamp(18px, calc(6.5vw - 6.54px), 40px)');
   border-radius: $myradius !important;
+  padding: var(--post-padding-y) var(--post-padding-x);
+
+  @supports (padding: 1cqi) {
+    --post-padding-x: unquote('clamp(14px, calc(7.5cqi - 12.5px), 40px)');
+    --post-padding-y: unquote('clamp(18px, calc(6.5cqi - 5.5px), 40px)');
+  }
+}
+
+.main-inner .post-block:not(:first-child):not(:first-child),
+.main-inner .pagination {
+  margin-top: unquote('clamp(8px, calc(1.25vw + 3.05px), 12px)');
+
+  @supports (margin-top: 1cqi) {
+    margin-top: unquote('clamp(8px, calc(1.25cqi + 3.25px), 12px)');
+  }
+}
+
+.posts-expand .post-button {
+  margin: var(--post-padding-y) 0 0;
+}
+
+.posts-collapse .post-content {
+  margin-left: unquote('clamp(0px, calc(11vw - 44px), 35px)');
+  margin-right: 0;
+
+  @supports (margin-left: 1cqi) {
+    margin-left: unquote('clamp(0px, calc(11cqi - 42px), 35px)');
+  }
 }
 
 /* 文章与页面标题 */
 .posts-expand .post-title {
   font-size: 1.45em;
   font-weight: bold;
-
-  +mobile() {
-    margin-top: 10px;
-  }
+  text-wrap: balance;
 }
 
 /* 文章标题 */
@@ -236,6 +268,14 @@ p {
 /* 字号大小（平滑随视口微调，避免 1200px 处突然跳字号） */
 .post-body {
   font-size: unquote('clamp(1em, 0.96em + 0.12vw, 1.09em)');
+
+  h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+  }
+
+  p, blockquote {
+    text-wrap: pretty;
+  }
 }
 
 /* 超链接 */
@@ -397,28 +437,14 @@ tbody tr {
   display: block;
   font-size: .95rem;
   line-height: 1.2;
-  margin: 15px -40px;
+  margin: 15px unquote('calc(var(--post-padding-x) * -1)');
   overflow: hidden;
-  padding: 1.25em 40px;
+  padding: 1.25em var(--post-padding-x);
   position: relative;
 
   @media (prefers-color-scheme: dark) {
     color: var(--text-color);
     background: $blockquote-bg-color-dark;
-  }
-}
-
-+mobile() {
-  .license {
-    margin: 15px -12px;
-    padding: 1.25em 12px;
-  }
-}
-
-+tablet() {
-  .license {
-    margin: 15px -20px;
-    padding: 1.25em 20px;
   }
 }
 
